@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TechNova — Innovating the Future</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #f9fafb;
+            --text: #1f2937;
+            --light-text: #6b7280;
+            --gradient-start: #3b82f6;
+            --gradient-end: #6366f1;
+            --shadow: 0 4px 6px rgba(0,0,0,0.08);
+            --transition: all 0.25s ease;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            color: var(--text);
+            background: var(--secondary);
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: rgba(255,255,255,0.95);
+            position: fixed;
+            inset: 0 0 auto 0;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1rem 5%;
+            box-shadow: var(--shadow);
+        }
+
+        .logo { display:flex; gap:0.5rem; align-items:center; font-weight:700; color:var(--primary); }
+        nav ul { display:flex; gap:1.5rem; list-style:none; align-items:center; }
+        nav a { color:var(--text); text-decoration:none; font-weight:500; }
+
+        .header-actions { display:flex; gap:0.75rem; }
+        .btn { padding:0.6rem 1.1rem; border-radius:999px; cursor:pointer; text-decoration:none; display:inline-block; }
+        .btn-primary { background: linear-gradient(45deg,var(--gradient-start),var(--gradient-end)); color:#fff; }
+        .btn-outline { border:2px solid var(--primary); color:var(--primary); background:transparent; }
+
+        .menu-toggle { display:none; font-size:1.25rem; cursor:pointer; }
+
+        /* Hero */
+        .hero { min-height:80vh; display:flex; gap:2rem; align-items:center; padding:6rem 5% 3rem; }
+        .hero-content { flex:1; }
+        .hero-content h1 { font-size:2.75rem; line-height:1.1; margin-bottom:1rem; }
+        .hero-content h1 .accent { color:var(--primary); }
+        .hero-content p { color:var(--light-text); max-width:720px; margin-bottom:1.25rem; }
+        .hero-image { flex:1; }
+        .hero-image img { width:100%; border-radius:16px; box-shadow:0 20px 40px rgba(0,0,0,0.08); }
+
+        .stats { display:flex; gap:2rem; margin-top:1.5rem; }
+        .stat-item h3 { color:var(--primary); font-size:1.5rem; }
+
+        /* Sections */
+        .section { padding:4rem 5%; }
+        .section-header { text-align:center; margin-bottom:2rem; }
+        .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.25rem; }
+        .feature-card { background:#fff; border-radius:12px; padding:1.25rem; box-shadow:var(--shadow); text-align:center; }
+
+        /* Testimonials */
+        .testimonials { background:transparent; }
+        .testimonial { background:#fff; border-radius:12px; padding:1rem; box-shadow:var(--shadow); }
+
+        /* CTA */
+        .cta { background: linear-gradient(135deg,var(--gradient-start),var(--gradient-end)); color:#fff; padding:2.5rem; border-radius:12px; text-align:center; }
+
+        footer { background:#0f1724; color:#e5e7eb; padding:3rem 5%; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:1rem; }
+
+        /* Responsive */
+        @media (max-width:900px){
+            .hero { flex-direction:column; padding-top:6.5rem; }
+            nav ul { display:none; }
+            .menu-toggle { display:block; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+        }
+
+        @media (max-width:480px){
+            .hero-content h1 { font-size:1.8rem; }
+            .stats { flex-direction:column; }
+            .footer-grid { grid-template-columns:1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="#home" class="logo"><i class="fas fa-rocket"></i><span>TechNova</span></a>
+
+        <div class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><i class="fas fa-bars"></i></div>
+
+        <nav>
+            <ul id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#solutions">Solutions</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="#" class="btn btn-outline">Sign In</a>
+            <a href="#" class="btn btn-primary">Get Started</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Transform your business with <span class="accent">advanced technology and Yukichannel</span></h1>
+                <p>Our cutting-edge solutions help businesses of all sizes improve efficiency, reduce costs, and accelerate growth through intelligent automation.</p>
+
+                <div class="cta-actions">
+                    <a href="#" class="btn btn-primary">Start Free Trial</a>
+                    <a href="#features" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <div class="stats">
+                    <div class="stat-item"><h3>12K+</h3><p>Active Users</p></div>
+                    <div class="stat-item"><h3>99%</h3><p>Satisfaction Rate</p></div>
+                    <div class="stat-item"><h3>247</h3><p>Customer Support</p></div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1470&q=80" alt="Dashboard interface showing analytics">
+            </div>
+        </section>
+
+        <section id="features" class="section">
+            <div class="section-header"><h2>Powerful Features</h2><p>Discover our platform's advanced capabilities designed to meet the evolving needs of your business.</p></div>
+
+            <div class="features">
+                <article class="feature-card"><div class="feature-icon"><i class="fas fa-chart-line"></i></div><h3>Advanced Analytics</h3><p>Gain insights with real-time data visualization and predictive analytics.</p></article>
+                <article class="feature-card"><div class="feature-icon"><i class="fas fa-robot"></i></div><h3>AI Automation</h3><p>Automate repetitive tasks with intelligent algorithms that learn over time.</p></article>
+                <article class="feature-card"><div class="feature-icon"><i class="fas fa-shield-alt"></i></div><h3>Enterprise Security</h3><p>Military-grade encryption and security protocols protect your data.</p></article>
+                <article class="feature-card"><div class="feature-icon"><i class="fas fa-sync"></i></div><h3>Seamless Integration</h3><p>Easily connect with your existing tools via our API ecosystem.</p></article>
+            </div>
+        </section>
+
+        <section class="section testimonials">
+            <div class="section-header"><h2>Trusted By Thousands</h2><p>Hear what our satisfied customers have to say about their experience.</p></div>
+
+            <div class="testimonial-grid">
+                <div class="testimonial"><p>Since implementing TechNova, our operational efficiency has increased by 40%.</p><div class="client"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1374&q=80" alt="Sarah Johnson"><div class="client-info"><h4>Sarah Johnson</h4><p>CTO, NexGen Solutions</p></div></div></div>
+                <div class="testimonial"><p>The implementation team was incredibly responsive and helped us customize the platform to fit our specific needs.</p><div class="client"><img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=1470&q=80" alt="Michael Rodriguez"><div class="client-info"><h4>Michael Rodriguez</h4><p>Operations Director, Innovatech</p></div></div></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="cta">
+                <h2>Ready to transform your business with Yukichannel?</h2>
+                <p>Join thousands of innovative companies already experiencing dramatic improvements in productivity and efficiency.</p>
+                <a href="#" class="btn btn-primary">Start Your Free Trial</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-column">
+                <div class="logo"><i class="fas fa-rocket"></i> TechNova</div>
+                <p>Empowering businesses with innovative technology solutions to drive growth and efficiency in the digital age.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="linkedin"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column"><h3>Products</h3><ul><li><a href="#">Platform</a></li><li><a href="#">Solutions</a></li></ul></div>
+            <div class="footer-column"><h3>Resources</h3><ul><li><a href="#">Documentation</a></li><li><a href="#">Blog</a></li></ul></div>
+            <div class="footer-column"><h3>Company</h3><ul><li><a href="#">About</a></li><li><a href="#">Careers</a></li></ul></div>
+        </div>
+
+        <div class="copyright" style="text-align:center;margin-top:1.5rem;color:#9ca3af;">
+            &copy; 2025 TechNova Inc. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menuToggle').addEventListener('click', function(){
+            const nav = document.getElementById('navMenu');
+            if (nav.style.display === 'flex') nav.style.display = 'none'; else nav.style.display = 'flex';
+            nav.style.flexDirection = 'column';
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(function(anchor){
+            anchor.addEventListener('click', function(e){
+                const href = this.getAttribute('href');
+                if (href && href.startsWith('#')){
+                    const target = document.querySelector(href);
+                    if (target){
+                        e.preventDefault();
+                        window.scrollTo({ top: target.offsetTop - 70, behavior: 'smooth' });
+                        // close mobile menu
+                        const nav = document.getElementById('navMenu');
+                        if (window.innerWidth <= 900) nav.style.display = 'none';
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
